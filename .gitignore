@@ -1,0 +1,7 @@
+# НЕ коммитим — пароли, БД, кэш, загрузки
+local/data/*.db
+local/data/*.sqlite3
+.env
+upload/
+cache/
+*.log
